@@ -1,0 +1,21 @@
+Bread;Walmart;2.5;100 pcs
+Milk;Target;1.8;50 bottles
+Sugar;Walmart;3.2;20 kg
+Rice;Costco;12.0;10 bags
+Coffee;Starbucks;15.5;30 packs
+Tea;Tesco;8.0;40 boxes
+Cheese;Aldi;10.0;25 kg
+Butter;Lidl;5.5;60 packs
+Eggs;Walmart;4.2;200 pcs
+Chocolate;Target;7.5;100 bars
+Apples;Costco;2.0;150 kg
+Bananas;Tesco;2.2;120 kg
+Chicken;Aldi;20.0;50 kg
+Beef;Lidl;25.0;40 kg
+Fish;Costco;18.0;30 kg
+Juice;Target;3.5;80 bottles
+Water;Walmart;1.0;200 bottles
+Oil;Tesco;6.5;70 liters
+Salt;Aldi;1.5;100 packs
+Flour;Lidl;2.8;90 kg
+
